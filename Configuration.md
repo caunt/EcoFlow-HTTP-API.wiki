@@ -1,4 +1,4 @@
-## Set environment variables to configure [**EcoFlow-MQTT-API**](https://github.com/caunt/EcoFlow-MQTT-API).
+All configuration is made by environment variables.
 
 ### ⚠️ Required
 #### 🔐 Authentication
