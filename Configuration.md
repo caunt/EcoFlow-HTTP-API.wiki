@@ -25,6 +25,15 @@ Choose **one**:
 |----------|---------|---------|
 | `ECOFLOW_POLLING_INTERVAL_SECONDS` | `15` | `-1` |
 
+#### History
+
+| Variable | Default | Example |
+|----------|---------|---------|
+| `ECOFLOW_HISTORY_MAX_AGE_DAYS` | `30` | `7` |
+| `ECOFLOW_HISTORY_MAX_SIZE_MEGABYTES` | `100` | `-1` |
+
+History is kept in memory only and is lost on restart. The oldest part is dropped once either limit is reached. A value that is not positive disables it.
+
 #### EcoFlow
 
 | Variable | Default |
