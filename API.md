@@ -28,7 +28,7 @@ curl "http://localhost:8080/{serialNumber}/history?from=-3600&fields=pd.soc"
   "to": 1764345600,
   "fields": ["pd.soc"],
   "initial": [54],
-  "changes": [[1764342417.52, 0, 55], [1764343802.107, 0, 56]]
+  "changes": [[1764342417520, 0, 55], [1764343802107, 0, 56]]
 }
 ```
 
