@@ -4,6 +4,7 @@
 | `GET /{serialNumber}` | Single device |
 | `GET /history` | History usage |
 | `GET /{serialNumber}/history` | Single device history |
+| `GET /history/export` | Whole history, compressed |
 
 Add `?flat` for plain-text `key=value` output.
 
@@ -39,3 +40,13 @@ curl "http://localhost:8080/{serialNumber}/history?from=-3600000&fields=pd.soc"
 | `changes` | Every change after that as `[time, index in fields, value]`, oldest first |
 
 All times are Unix milliseconds.
+
+### History export
+
+`GET /history/export` returns everything the history holds as one [protobuf](https://protobuf.dev) message. Blocks are sent as they are stored, still compressed with Brotli, so the file is about as big as the memory the history uses.
+
+```sh
+curl -o history.pb "http://localhost:8080/history/export"
+```
+
+The format and how to read it are described in [history.proto](https://github.com/caunt/EcoFlow-HTTP-API/blob/main/src/EcoFlow.Mqtt.Api/History/history.proto).
