@@ -8,6 +8,8 @@
 
 Add `?flat` for plain-text `key=value` output.
 
+`GET /` and `GET /history/export` are disabled when serial numbers are hidden, see [Configuration](https://github.com/caunt/EcoFlow-HTTP-API/wiki/Configuration#privacy).
+
 ### History
 
 Every change of every device value is kept in memory, see [Configuration](https://github.com/caunt/EcoFlow-HTTP-API/wiki/Configuration#history) for its limits.
